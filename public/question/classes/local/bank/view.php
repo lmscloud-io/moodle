@@ -1193,6 +1193,7 @@ class view {
                 // Check capabilities.
                 $capcount = 0;
                 foreach ($action->get_bulk_action_capabilities() as $capability) {
+                    // Mdlcode-disable-next-line cannot-parse-capability
                     if (has_capability($capability, $catcontext)) {
                         $capcount ++;
                     }
