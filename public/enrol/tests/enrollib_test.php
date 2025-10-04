@@ -308,7 +308,7 @@ final class enrollib_test extends advanced_testcase {
      * When a value for user id is present, the method should make sure the user has the proper capability to
      * un-enrol users before removing the enrolment data. If the capabilities are missing the data should not be removed.
      *
-     * @param array $excludedcapabilities The capabilities that should be excluded from the user's role
+     * @param array $excludedcapabilities {Mdlcode-variant-capability} The capabilities that should be excluded from the user's role
      * @param bool $expected The expected results
      */
     #[\PHPUnit\Framework\Attributes\DataProvider('enrol_course_delete_with_userid_provider')]
